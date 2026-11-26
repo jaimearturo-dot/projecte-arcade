@@ -1,8 +1,59 @@
 import random
+from robot import robot
 
 #Juego 1 - piedra, papel o tijera
 def janken():
-    print("Aqui esta tu juego de piedra, papel o tijera")
+    print("\n =--PIEDRA, PAPEL o TIJERAS--=")
+    print("1.primero que llegue a 3 victorias")
+    print("2.primero que llegue a 5 victorias")
+    modo = input("Seleccione el modo")
+    if modo == "1":
+        limite = 3
+    elif modo == "2":
+        limite = 3
+    else:
+        print("Modo incorrecto")
+        return
+    usuario = 0
+    maquina = 0
+
+    while usuario < limite and maquina < limite:
+        print("\n puntuacion:")
+        print("jugador:", usuario)
+        print("Robot:", maquina)
+
+        jugada = input(
+            "\n Elije piedra, papel o tijera:"
+        ).lower()
+
+        if jugada not in ["piedra, papel o tijera"]:
+            print("jugada incorrecta.")
+            continue
+
+    respuesta = robot.jugada_robot()
+
+    print("El robot ha elegido:", respuesta)
+
+    if jugada == respuesta:
+        print("Empate")
+
+    elif(
+        (jugada == "piedra" and respuesta == "tijera") or
+        (jugada == "papel" and respuesta == "piedra") or 
+        (jugada == "tijera" and respuesta == "papel")
+    ):
+        print("El robot gana esta ronda")
+        usuario +=1
+    else:
+        print("El robot gana esta ronda.")
+        maquina +=1
+
+    print("\n ==--RESULTADO FINAL--==")
+
+    if usuario > robot:
+        print("Has ganado la partida")
+    else:
+        print("El robot gana la aprtida")
 
 #Juego 2 - Adivina el numero
 def nana():
@@ -11,7 +62,7 @@ def nana():
 
     print("\n-- Adivina el numero--")
 
-    while true:
+    while True:
         respuesta = int(input("introduce un numero del 1 al 100"))
         intentos += 1
 
