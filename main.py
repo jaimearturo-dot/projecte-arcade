@@ -11,7 +11,7 @@ opcion = input("Seleccione un juego: ")
 #realisamos el menu de los juegos deseados
 while opcion!="4":
     if opcion == "1":
-        juegos.jacken()
+        juegos.janken()
     elif opcion == "2":
         juegos.nana()
     elif opcion == "3":
