@@ -17,7 +17,7 @@ def janken():
     usuario = 0
     maquina = 0
 
-    while usuario < limite and maquina < limite:
+    while usuario < 3 and maquina < limite:
         print("\n puntuacion:")
         print("jugador:", usuario)
         print("Robot:", maquina)
@@ -30,8 +30,8 @@ def janken():
             print("jugada incorrecta.")
             continue
 
-    respuesta = robot.jugada_robot()
-
+    respuesta = robot.juada_robot():
+    
     print("El robot ha elegido:", respuesta)
 
     if jugada == respuesta:
