@@ -19,5 +19,6 @@ elif opcion == "3":
 elif opcion == "s":
     print("adiosito")
     break
+
 else:
-    print("eres tonto, como elijes esta opcion subnormal.")
+    print("eres tonto?, como elijes esta opcion subnormal.")
