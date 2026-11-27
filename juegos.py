@@ -34,7 +34,7 @@ def janken():
             print("Jugada incorrecta.")
             continue
 
-    respuesta = bot.janken()
+    respuesta = bot.playing()
     print("El robot ha elegido:", respuesta)
 
     if jugada == respuesta:
