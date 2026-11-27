@@ -1,6 +1,5 @@
 import random
 import robot
-import sys
 
 #Juego 1 - piedra, papel o tijera
 def janken():
