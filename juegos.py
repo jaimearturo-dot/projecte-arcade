@@ -109,6 +109,6 @@ def tragaperras():
                 print("¡Bien! Tienes 2 simbolos iguales.")
             else:
                 print("¡Mala suerte! no has ganado.")
-
+    
         else:
             print("Bueno, gracias por jugar")
