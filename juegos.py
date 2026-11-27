@@ -30,11 +30,11 @@ def janken():
             "\n Elije piedra, papel o tijera:"
         ).lower()
 
-        if jugada not in ["piedra", "papel" o "tijera"]:
+        if jugada not in ["piedra", "papel", "tijera"]:
             print("Jugada incorrecta.")
             continue
 
-    respuesta = robot.playing()
+    respuesta = bot.playing()
     print("El robot ha elegido:", respuesta)
 
     if jugada == respuesta:
