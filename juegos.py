@@ -3,18 +3,21 @@ import robot
 
 #Juego 1 - piedra, papel o tijera
 def janken():
+    #Aqui hacmos el menu del primer juego
     print("\n =--PIEDRA, PAPEL o TIJERAS--=")
     print("1.primero que llegue a 3 victorias")
     print("2.primero que llegue a 5 victorias")
+    #Aqui seleccionamos el modo de juego basandonos en el numero
     modo = input("Seleccione el modo: ")
+    #Aqui hacemos que "if" nos haga decir que ganaremos basandonos a en el modo de juego que hayamos pedido
     if modo == "1":
         limite = 3
     elif modo == "2":
         limite = 5
     else:
-        print("Modo incorrecto")
+        print("Modo incorrecto") #Si hay un modo no deseado, lo haremos saber
         return
-
+     #Aqui veremos cuantos puntos tiene cada "jugador"
     usuario = 0
     maquina = 0
 
@@ -27,7 +30,7 @@ def janken():
 
         jugada = input(
             "\n Elije piedra, papel o tijera:"
-        ).lower()
+        ).lower() #Aqui seleccionamos que opcion tirar y despues viene las opciones la cual se seleccionara dependiendo si vamos ganando o no.
 
         if jugada not in ["piedra", "papel", "tijera"]:
             print("Jugada incorrecta.")
@@ -43,7 +46,7 @@ def janken():
             (jugada == "piedra" and respuesta == "tijera") or
             (jugada == "papel" and respuesta == "piedra") or 
             (jugada == "tijera" and respuesta == "papel")
-        ):
+        ): # Aqui vemos como funcionan la jugadas
             print("El robot gana esta ronda")
             usuario +=1
         else:
@@ -59,7 +62,7 @@ def janken():
 
 #Juego 2 - Adivina el numero
 def nana():
-    numero = random.randint(1,100)
+    numero = random.randint(1,100) #seleccionamos el rango de los numero que deberiamos acertar
     intentos = 0
 
     print("\n-- Adivina el numero--")
@@ -67,8 +70,8 @@ def nana():
     while True:
         respuesta = int(input("introduce un numero del 1 al 100:"))
         intentos += 1
-
-        if respuesta > numero:
+        #Aqui hacemos las opciones dependiendo que numero hayamos elejido, ya sea muy largo o muy corto
+        if respuesta > numero: 
             print("Demasiado alto.")
         elif respuesta < numero:
             print("Demasiado bajo")
@@ -87,7 +90,7 @@ def tragaperras():
         jugar = input("\n¿Quieres tirar de la tragaperras? (S/N):").strip().upper()
         if jugar == "N":
             print("¡Gracias por jugar!")
-            break
+            exit()
         elif jugar == "S":
             resultado = [
                 random.choice(simbolos),
