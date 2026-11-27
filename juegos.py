@@ -19,7 +19,7 @@ def janken():
     usuario = 0
     maquina = 0
 
-    bot = robot.robot()
+    bot = robot.Robot()
 
     while usuario < limite and maquina < limite:
         print("\n puntuacion:")
