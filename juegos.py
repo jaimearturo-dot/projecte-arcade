@@ -110,3 +110,4 @@ def tragaperras():
 
         else:
             print("Bueno, gracias por jugar")
+        break
