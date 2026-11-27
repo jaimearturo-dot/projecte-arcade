@@ -30,7 +30,7 @@ def janken():
             print("jugada incorrecta.")
             continue
 
-    respuesta = robot.juada_robot():
+    respuesta = robot.juada_robot()
     
     print("El robot ha elegido:", respuesta)
 
@@ -82,10 +82,10 @@ def tragaperras():
     print("            MINI TRAGAPERRAS")
     print("===================================")
     while True:
-        jugar = input("\n¿Quieres tirar de la tragaperras? (S/N)").lower()
-
+        jugar = input("\n¿Quieres tirar de la tragaperras? (S/N)").strip().upper()
         if jugar == "N":
             print("¡Gracias por jugar!")
+            break
         elif jugar == "S":
             resultado = [
                 random.choice(simbolos),

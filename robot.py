@@ -6,5 +6,5 @@ class robot:
     game = ["pedra","paper","tisora"]
 
     def playing(self):
-        choice = random.choice(self.game)
-        return choice
+        respuesta = random.choice(self.game)
+        return respuesta
