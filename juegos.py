@@ -33,22 +33,22 @@ def janken():
             print("Jugada incorrecta.")
             continue
 
-    respuesta = bot.playing()
-    print("El robot ha elegido:", respuesta)
+        respuesta = bot.playing()
+        print("El robot ha elegido:", respuesta)
 
-    if jugada == respuesta:
-        print("Empate")
+        if jugada == respuesta:
+            print("Empate")
 
-    elif(
-        (jugada == "piedra" and respuesta == "tijera") or
-        (jugada == "papel" and respuesta == "piedra") or 
-        (jugada == "tijera" and respuesta == "papel")
-    ):
-        print("El robot gana esta ronda")
-        usuario +=1
-    else:
-        print("El robot gana esta ronda.")
-        maquina +=1
+        elif(
+            (jugada == "piedra" and respuesta == "tijera") or
+            (jugada == "papel" and respuesta == "piedra") or 
+            (jugada == "tijera" and respuesta == "papel")
+        ):
+            print("El robot gana esta ronda")
+            usuario +=1
+        else:
+            print("El robot gana esta ronda.")
+            maquina +=1
 
     print("\n ==--RESULTADO FINAL--==")
 
