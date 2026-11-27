@@ -1,23 +1,27 @@
 import random
 import robot
 import sys
+
 #Juego 1 - piedra, papel o tijera
 def janken():
     print("\n =--PIEDRA, PAPEL o TIJERAS--=")
     print("1.primero que llegue a 3 victorias")
     print("2.primero que llegue a 5 victorias")
-    modo = input("Seleccione el modo")
+    modo = input("Seleccione el modo: ")
     if modo == "1":
         limite = 3
     elif modo == "2":
-        limite = 3
+        limite = 5
     else:
         print("Modo incorrecto")
         return
+
     usuario = 0
     maquina = 0
 
-    while usuario < 3 and maquina < limite:
+    bot = robot.robot()
+
+    while usuario < limite and maquina < limite:
         print("\n puntuacion:")
         print("jugador:", usuario)
         print("Robot:", maquina)
@@ -26,12 +30,11 @@ def janken():
             "\n Elije piedra, papel o tijera:"
         ).lower()
 
-        if jugada not in ["piedra, papel o tijera"]:
-            print("jugada incorrecta.")
+        if jugada not in ["piedra", "papel" o "tijera"]:
+            print("Jugada incorrecta.")
             continue
 
-    respuesta = robot.juada_robot()
-    
+    respuesta = robot.playing()
     print("El robot ha elegido:", respuesta)
 
     if jugada == respuesta:
