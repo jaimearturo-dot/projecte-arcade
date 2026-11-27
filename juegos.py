@@ -65,7 +65,7 @@ def nana():
     print("\n-- Adivina el numero--")
 
     while True:
-        respuesta = int(input("introduce un numero del 1 al 100"))
+        respuesta = int(input("introduce un numero del 1 al 100:"))
         intentos += 1
 
         if respuesta > numero:
@@ -84,7 +84,7 @@ def tragaperras():
     print("            MINI TRAGAPERRAS")
     print("===================================")
     while True:
-        jugar = input("\n¿Quieres tirar de la tragaperras? (S/N)").strip().upper()
+        jugar = input("\n¿Quieres tirar de la tragaperras? (S/N):").strip().upper()
         if jugar == "N":
             print("¡Gracias por jugar!")
             sys.exit()
