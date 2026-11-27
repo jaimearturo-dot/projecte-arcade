@@ -87,7 +87,7 @@ def tragaperras():
         jugar = input("\n¿Quieres tirar de la tragaperras? (S/N):").strip().upper()
         if jugar == "N":
             print("¡Gracias por jugar!")
-            sys.exit()
+            break
         elif jugar == "S":
             resultado = [
                 random.choice(simbolos),
