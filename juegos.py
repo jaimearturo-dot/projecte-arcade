@@ -1,6 +1,6 @@
 import random
 import robot
-
+import sys
 #Juego 1 - piedra, papel o tijera
 def janken():
     print("\n =--PIEDRA, PAPEL o TIJERAS--=")
@@ -85,7 +85,7 @@ def tragaperras():
         jugar = input("\n¿Quieres tirar de la tragaperras? (S/N)").strip().upper()
         if jugar == "N":
             print("¡Gracias por jugar!")
-            break
+            sys.exit()
         elif jugar == "S":
             resultado = [
                 random.choice(simbolos),
@@ -110,4 +110,3 @@ def tragaperras():
 
         else:
             print("Bueno, gracias por jugar")
-        break
