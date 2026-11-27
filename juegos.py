@@ -109,4 +109,4 @@ def tragaperras():
                 print("¡Mala suerte! no has ganado.")
 
         else:
-            print("Opcion incorrecta. Escribes S o N")
+            print("Bueno, gracias por jugar")
