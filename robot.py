@@ -2,7 +2,7 @@ import random
 
 class robot:
     name = "machine"
-    game = ["pedra","paper","tisora"]
+    game = ["piedra","papel","tijeras"]
 
     def playing(self):
         respuesta = random.choice(self.game)
