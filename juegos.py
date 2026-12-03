@@ -21,9 +21,9 @@ def janken():
     usuario = 0
     maquina = 0
 
-    bot = robot.robot()
+    bot = robot.robot() #"robot.robot()" serain para que el archivo "robot" donde jugaria como el roval.
 
-    while usuario < limite and maquina < limite:
+    while usuario < limite and maquina < limite: 
         print("\n puntuacion:")
         print("jugador:", usuario)
         print("Robot:", maquina)
@@ -75,13 +75,13 @@ def nana():
             print("Demasiado alto.")
         elif respuesta < numero:
             print("Demasiado bajo")
-        else:
+        else: 
             print("¡Felicidades! Has acertado")
             print("Numero de intentos.", intentos)
             break
 
 #Juego 3 - Tragaperras
-def tragaperras():
+def tragaperras()
     simbolos = ["🍒", "💀", "🍉", "⭐", "🍎"]
     print("\n=================================")
     print("            MINI TRAGAPERRAS")
