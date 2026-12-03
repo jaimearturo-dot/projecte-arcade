@@ -9,7 +9,7 @@ print("4.salida")
 print("========================================")
 opcion = input("Seleccione un juego: ")
 #realisamos el menu de los juegos deseados
-while opcion!="4":
+while opcion!="4": # opcion 4 es la salida del juego y el "!" nos ayuda a comprar que 2 valores no sean iguales.
     if opcion == "1":
         juegos.janken()
     elif opcion == "2":
